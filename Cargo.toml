@@ -1,0 +1,11 @@
+[package]
+name = "income_tax"
+version = "0.1.0-alpha.0"
+edition = "2024"
+description = "Handles basic incomes and taxes."
+authors = ["Dmytro Kovalchuk <dimasmith@gmail.com>"]
+license = "MIT"
+repository = "https://github.com/dimasmith/income_tax.git"
+
+[dependencies]
+thiserror = "2.0.16"
